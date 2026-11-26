@@ -49,3 +49,4 @@ Stock_Market_Project/
 ## 👤 Author
 
 - **Sipra Kundu** - [@siprakundu2004-alt](https://github.com/siprakundu2004-alt)
+- https://stock-market-analyzer-brown.vercel.app/
